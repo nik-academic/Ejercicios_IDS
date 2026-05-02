@@ -1,0 +1,2 @@
+nombre="Lucas"
+echo $nombre
